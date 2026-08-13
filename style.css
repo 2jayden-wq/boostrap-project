@@ -1,0 +1,15 @@
+.container-fluid{
+    background-color: rgb(126, 78, 19);
+    height: 5rem;
+}
+
+.row{
+    background-color: rgb(240, 199, 164);
+    height: 4.7rem;
+}
+
+[class*="col-"]{
+    background-color: salmon;
+    height: 4.22rem;
+    border: 2px rgb(0, 0, 0, 0.3) solid;
+}

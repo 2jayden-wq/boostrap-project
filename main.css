@@ -1,0 +1,42 @@
+body.login-body{
+    background-color: rgb(209, 209, 255);
+}
+.container.login-container{
+    margin-top: 8%;
+}
+.card.login-card{
+    padding: 40px 0px 20px;
+    background-color:rgb(161, 161, 214) ;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0, 0.5);
+    width: 100%;
+
+
+}
+.img.login-logo{
+    padding: 2rem 2rem 2rem 2rem;
+    margin: auto;
+    display: block;
+    width: 50%;
+    max-height: 280px;
+    object-fit: cover;
+    display: block;
+}
+.login-form{
+    padding: 0px 20px 0px 20px;
+    display: block;
+     margin: auto;
+    gap: 15px; 
+}
+.btn.login-btn{
+   color: white;
+   background-color: rgb(149, 99, 149);
+   width: 100%;
+   margin-bottom: 1.2rem;
+}
+a.create-new-account{
+    color: rgb(149, 99, 149);
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+}
